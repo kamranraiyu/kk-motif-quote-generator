@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171923">
+  <title>Motif — A Quote Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">m.</span><span>MOTIF<span class="brand-sub"> / WORDS THAT STAY</span></span></a>
+    <div class="top-meta"><span class="live-dot"></span> DAILY INSPIRATION <span class="meta-divider">/</span> VOL. 01</div>
+  </header>
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">A SMALL PAUSE IN YOUR DAY</p>
+      <h1>Find a thought.<br><span>Keep it close.</span></h1>
+      <p class="intro-copy">A collection of words worth carrying with you. Take a moment, find a line, make it yours.</p>
+      <div class="collection-count"><strong id="quoteCount">12</strong><span>LINES IN THIS COLLECTION</span></div>
+    </section>
+    <section class="quote-panel">
+      <div class="panel-head"><span>SELECTED THOUGHT</span><span id="counter">01 — 12</span></div>
+      <div class="quote-stage" id="quoteStage">
+        <div class="quote-symbol">“</div>
+        <blockquote id="quoteText">The secret of getting ahead is getting started.</blockquote>
+        <div class="quote-rule"></div>
+        <div class="quote-author"><span class="author-dash"></span><span id="quoteAuthor">Mark Twain</span></div>
+        <div class="quote-category" id="quoteCategory">MOMENTUM</div>
+      </div>
+      <div class="controls">
+        <button class="round-btn" id="prevBtn" aria-label="Previous quote">←</button>
+        <button class="next-btn" id="nextBtn">ANOTHER THOUGHT <span>↗</span></button>
+        <button class="round-btn" id="randomBtn" aria-label="Random quote">⤨</button>
+      </div>
+      <div class="utility-row">
+        <button class="text-btn" id="copyBtn">▢ &nbsp; COPY LINE</button>
+        <button class="text-btn save-btn" id="saveBtn">♡ &nbsp; SAVE TO FAVOURITES</button>
+        <span class="saved-note" id="savedNote" aria-live="polite"></span>
+      </div>
+    </section>
+    <aside class="side-note">
+      <span class="side-index">01 / 03</span>
+      <p>“A good sentence can change the shape of an ordinary afternoon.”</p>
+      <span class="side-caption">THE MOTIF NOTEBOOK</span>
+    </aside>
+  </main>
+  <section class="bottom-strip">
+    <div><span class="strip-label">YOUR NOTEBOOK</span><strong id="savedCount">00</strong><span> SAVED LINES</span></div>
+    <button id="openSaved" class="saved-link">VIEW FAVOURITES <span>↗</span></button>
+    <div class="keyboard-hint">TIP: USE ← → TO EXPLORE</div>
+  </section>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="savedDrawer" aria-label="Saved quotes">
+    <div class="drawer-head"><div><span class="eyebrow">YOUR COLLECTION</span><h2>Saved lines</h2></div><button id="closeSaved" class="close-btn">×</button></div>
+    <div id="savedList" class="saved-list"></div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
